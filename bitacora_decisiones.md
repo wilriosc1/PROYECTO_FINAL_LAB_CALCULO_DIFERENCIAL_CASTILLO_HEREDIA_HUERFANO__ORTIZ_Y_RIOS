@@ -19,3 +19,13 @@
 - **Qué hicimos:** Declaramos que nuestro modelo vale entre el **minuto 0 y el minuto 25**.
 - **Qué descartamos:** Confiar en la parábola fuera de esos 25 minutos.
 - **Por qué:** En ese rango de tiempo el error es mínimo y alcanzamos a ver perfectamente cuando el tinto pasa por los 62,8 °C ideales (alrededor del minuto 7).
+
+## Decisión 5: Punto de interés y pasos h para la derivada (Hito 3)
+- **Qué hicimos:** Escogimos el minuto $a = 7$ y calculamos el cociente incremental para $h = 1, 0.1, 0.01, 0.001$.
+- **Qué descartamos:** Evaluar en $t = 0$ o usar un solo paso grande.
+- **Por qué:** El minuto 7 es cuando el tinto llega a su temperatura ideal ($62,8\text{ }^\circ\text{C}$), y achicar $h$ hasta $0,001$ muestra cómo el promedio se acerca a la derivada exacta ($-2,51\text{ }^\circ\text{C/min}$).
+
+## Decisión 6: Separar datos reales de supuestos en la conclusión (Hito 4)
+- **Qué hicimos:** Aclarar que el umbral de $62,8\text{ }^\circ\text{C}$ sale de datos reales (Cotter, 2022), mientras que la curva $T(t)$ y $k \approx 0,055\text{ min}^{-1}$ son supuestos simulados para Manizales.
+- **Qué descartamos:** Presentar todo como medición física de laboratorio propia.
+- **Por qué:** Para ser honestos con los límites del modelo y señalar que cambiar el material del pocillo (cerámica vs. cartón) cambiaría $k$ y el minuto ideal.
