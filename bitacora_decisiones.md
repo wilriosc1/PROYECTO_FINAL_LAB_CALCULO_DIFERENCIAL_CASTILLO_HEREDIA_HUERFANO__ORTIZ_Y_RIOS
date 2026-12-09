@@ -1,6 +1,6 @@
 # Bitácora de Decisiones del Equipo — Fenómeno 7: El tinto se enfría
 
-**Integrantes:** Castillo, Heredia, Huérfano, Ortiz y Ríos (Cálculo Diferencial 2026-II, UNAL Manizales).
+**Integrantes:** Castillo, Heredia, Huérfano, Ortiz y Ríos 
 
 ---
 
